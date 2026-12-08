@@ -1,0 +1,18 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="265" height="74.0002" viewBox="0 0 265 74.0002" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="line + dot">
+<path id="line" d="M1.0001 1.0001L23.0942 33.3039L32.7461 34.295L42.4849 23.7236L52.1368 32.9735L61.7887 35.9467L71.4405 34.295L81.0924 30.3307L90.7443 32.6432L100.396 45.1967L110.048 41.5628L119.7 40.2413L129.439 48.5002L139.091 58.0805L148.743 50.4823L158.394 59.7323L168.046 48.1699L177.698 55.768L187.35 47.5092L197.002 51.8038L206.654 47.8395L216.393 51.1431L226.044 61.0537L235.696 67.0001L245.348 63.3662L255 64.6876" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#FF7584"/>
+<g id="dot">
+<g id="Ellipse 6" filter="url(#filter0_f_0_263)">
+<circle cx="256" cy="65.0002" r="5" fill="#FF7584" fill-opacity="0.15"/>
+</g>
+<circle id="Ellipse 5" cx="256" cy="65.0002" r="2.5" fill="#FF7584" stroke="#FF7584"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_263" x="247" y="56.0002" width="18" height="18" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="2" result="effect1_foregroundBlur_0_263"/>
+</filter>
+</defs>
+</svg>
